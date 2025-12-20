@@ -1,0 +1,6 @@
+# MedicalRAG maintainer
+* @daretechie
+
+# Core modules
+/src/medicalrag/core/ @daretechie
+/src/medicalrag/providers/ @daretechie
